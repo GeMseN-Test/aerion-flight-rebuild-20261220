@@ -1,3 +1,6 @@
+// AERION — Ring Flight Over Azure Isles: a raw-WebGL 3D ring flight over island terrain,
+// rebuilt with real gameplay screenshots so the cover shows the actual chase view, runway,
+// glowing rings and HUD the judge will fly. Entrypoint authored for this rebuild entry.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
